@@ -1,0 +1,64 @@
+[
+  {
+    "id": "courseshare",
+    "name": "CourseShare",
+    "category": "Education Platform",
+    "status": "Live",
+    "featured": true,
+    "image": "/images/projects/courseshare.jpeg",
+    "description": "A university resource-sharing platform where students collect, organize, rate, and collaborate around study materials so learning resources are easier to discover and trust.",
+    "technologies": ["React", "Spring Boot", "REST API", "JWT", "Supabase", "PostgreSQL"],
+    "live": "https://courseshare-frontend.vercel.app/",
+    "source": "https://github.com/986JR/courseshare-frontend",
+    "backend": "https://github.com/986JR/courseshare-backend"
+  },
+  {
+    "id": "it-dailywork",
+    "name": "IT DailyWork",
+    "category": "Operations",
+    "status": "Live",
+    "featured": true,
+    "image": "/images/projects/it-dailywork.jpeg",
+    "description": "A daily work reporting platform where IT staff submit reports to supervisors, supervisors track activities, and teams communicate through real-time chat.",
+    "technologies": ["React", "Spring Boot", "Realtime Chat", "Role Management", "REST API"],
+    "live": "https://it-daily-work.vercel.app/login",
+    "source": "https://github.com/986JR/dailyworks"
+  },
+  {
+    "id": "exam-verify",
+    "name": "Exam Verify",
+    "category": "Verification",
+    "status": "In Development",
+    "featured": true,
+    "image": "/images/projects/exam-verify.jpeg",
+    "description": "A UDOM-focused exam eligibility system that scans student IDs and uses registration numbers to verify exam access without printed tickets, improving privacy and operational simplicity.",
+    "technologies": ["React", "Spring Boot", "Scanner Workflow", "Security", "REST API"],
+    "live": "",
+    "source": "https://github.com/986JR/Exam-verify"
+  },
+  {
+    "id": "booksphere",
+    "name": "BookSphere",
+    "category": "SaaS",
+    "status": "In Development",
+    "featured": false,
+    "image": "/images/projects/booksphere.jpeg",
+    "description": "A SaaS library management platform for Tanzanian institutions that need a shared, affordable digital library system instead of expensive custom software.",
+    "technologies": ["SaaS", "Spring Boot", "React", "Multi-Tenant", "PostgreSQL", "JWT"],
+    "live": "",
+    "source": "https://github.com/986JR/saaslibms_frontend",
+    "backend": "https://github.com/986JR/saaslibms"
+  },
+  {
+    "id": "korva-srms",
+    "name": "Korva SRMS",
+    "category": "Interview Task",
+    "status": "In Development",
+    "featured": false,
+    "image": "/images/projects/korva-srms.jpeg",
+    "description": "A student records management system built for an interview task, focused on structured records, clean screens, and maintainable frontend architecture.",
+    "technologies": ["React", "SRMS", "Dashboard", "Forms", "Data Management"],
+    "live": "",
+    "source": "https://github.com/rayomitz/interviews"
+  }
+]

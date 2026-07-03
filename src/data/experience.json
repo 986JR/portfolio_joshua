@@ -1,0 +1,18 @@
+[
+  {
+    "role": "Full-Stack Project Builder",
+    "company": "Personal & Academic Projects",
+    "period": "2024 - Present",
+    "location": "Tanzania",
+    "summary": "Designing and implementing practical web platforms that solve education, reporting, verification, and library management problems.",
+    "highlights": ["Built secure Spring Boot APIs with JWT authentication", "Integrated React frontends with backend services", "Worked with PostgreSQL, Supabase, and deployment workflows"]
+  },
+  {
+    "role": "Backend Developer Focus",
+    "company": "Self-Directed Learning",
+    "period": "2023 - Present",
+    "location": "Remote",
+    "summary": "Deepening backend engineering skills through Java, Spring Boot, security, REST architecture, and production-style project structure.",
+    "highlights": ["Practiced clean layered architecture", "Implemented authentication and authorization flows", "Documented and tested APIs with Postman"]
+  }
+]

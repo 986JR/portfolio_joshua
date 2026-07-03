@@ -1,0 +1,14 @@
+[
+  { "category": "Backend", "icon": "Server", "items": ["Spring Boot", "REST APIs", "Spring Security", "JWT Authentication", "Layered Architecture", "File Uploads"] },
+  { "category": "Programming Languages", "icon": "Code2", "items": ["Java", "JavaScript", "HTML5", "CSS3"] },
+  { "category": "Databases", "icon": "Database", "items": ["PostgreSQL", "MySQL", "Supabase"] },
+  { "category": "Frontend", "icon": "LayoutDashboard", "items": ["React", "React Router", "Tailwind CSS", "Responsive UI", "Framer Motion"] },
+  { "category": "APIs", "icon": "Cable", "items": ["REST Design", "Authentication Flows", "JSON", "API Testing"] },
+  { "category": "Machine Learning", "icon": "Brain", "items": ["Foundational Concepts", "Data Preparation", "Model Awareness"] },
+  { "category": "Tools", "icon": "Wrench", "items": ["VS Code", "IntelliJ IDEA", "Postman", "Figma Basics"] },
+  { "category": "DevOps", "icon": "Settings2", "items": ["Environment Config", "Build Pipelines", "Deployment Readiness"] },
+  { "category": "Deployment", "icon": "CloudUpload", "items": ["Vercel", "Render", "Static Hosting"] },
+  { "category": "Cloud", "icon": "Cloud", "items": ["Supabase Storage", "Managed Database Workflows"] },
+  { "category": "Testing", "icon": "CheckCircle2", "items": ["Manual QA", "API Validation", "Regression Checks"] },
+  { "category": "Version Control", "icon": "GitBranch", "items": ["Git", "GitHub", "Branching", "Pull Requests"] }
+]

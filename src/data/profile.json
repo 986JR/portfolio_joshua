@@ -1,0 +1,18 @@
+{
+  "name": "Joshua Rodgers Mwakipesile",
+  "brand": "Joshua.dev",
+  "title": "Software Engineering Student & Full-Stack Developer",
+  "location": "Dodoma, Tanzania",
+  "email": "joshuaridgers986@gmail.com",
+  "phone": "+255765681723",
+  "whatsapp": "https://wa.me/255765681723",
+  "resume": "/resume/Joshua_Rodgers_CV.pdf",
+  "avatar": "/images/profile.png",
+  "summary": "I build secure, scalable web platforms with Java, Spring Boot, React, REST APIs, JWT authentication, and practical product thinking. I am currently studying Software Engineering at the University of Dodoma and growing into a full-stack engineer with a strong backend foundation.",
+  "shortSummary": "Java/Spring Boot and React developer focused on useful, secure, production-minded web platforms.",
+  "stats": [
+    { "label": "Core Stack", "value": "Java + React" },
+    { "label": "Projects", "value": "5+" },
+    { "label": "Focus", "value": "Secure APIs" }
+  ]
+}

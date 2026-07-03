@@ -1,0 +1,18 @@
+[
+  {
+    "school": "University of Dodoma (UDOM)",
+    "program": "Bachelor Degree in Software Engineering",
+    "period": "2023 - Present",
+    "location": "Dodoma, Tanzania",
+    "details": "Formal software engineering study supported by hands-on projects in backend development, web platforms, data privacy, and scalable application design.",
+    "courses": ["Java OOP", "Spring Boot REST API", "Database Systems", "Software Engineering", "Web Development"]
+  },
+  {
+    "school": "Online & Documentation-Based Learning",
+    "program": "Full-Stack Engineering Growth",
+    "period": "Ongoing",
+    "location": "Remote",
+    "details": "Supplementing university study with direct documentation, project work, and focused learning in React, Spring Security, deployment, and modern UI engineering.",
+    "courses": ["React.js", "Spring Security", "Tailwind CSS", "Framer Motion", "API Design"]
+  }
+]
