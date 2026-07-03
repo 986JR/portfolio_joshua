@@ -240,6 +240,40 @@ img { max-width: 100%; display: block; }
   transition: transform .5s ease;
 }
 .project-card:hover .project-image { transform: scale(1.04); }
+.project-preview-list {
+  display: grid;
+  gap: .75rem;
+}
+.project-preview-row {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+  align-items: center;
+  gap: .8rem;
+  min-height: 4rem;
+  border-radius: 1rem;
+  padding: .55rem;
+  background: #111521;
+  box-shadow: inset 6px 6px 14px rgba(0,0,0,.32), inset -6px -6px 14px rgba(255,255,255,.03);
+}
+.project-preview-row img {
+  width: 4rem;
+  height: 3rem;
+  border-radius: .75rem;
+  object-fit: cover;
+}
+.project-preview-row strong,
+.project-preview-row small {
+  display: block;
+}
+.project-preview-row strong {
+  color: #f6f7fb;
+  font-size: .92rem;
+}
+.project-preview-row small {
+  margin-top: .12rem;
+  color: #9aa3b2;
+  font-size: .75rem;
+}
 
 .filter-bar {
   display: grid;

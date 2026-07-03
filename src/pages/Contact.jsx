@@ -9,12 +9,14 @@ export default function Contact() {
     { label: "Email", value: profile.email, href: `mailto:${profile.email}`, icon: "Mail" },
     { label: "Phone", value: profile.phone, href: `tel:${profile.phone}`, icon: "Phone" },
     { label: "Location", value: profile.location, href: null, icon: "MapPin" },
-    { label: "WhatsApp", value: "Message Joshua", href: profile.whatsapp, icon: "MessageCircle" }
+    { label: "WhatsApp", value: "Message Joshua", href: profile.whatsapp, icon: "MessageCircle" },
+    { label: "Instagram", value: "@j.___r9", href: profile.instagram, icon: "Instagram" },
+    { label: "TikTok", value: "@smerck9", href: profile.tiktok, icon: "Music2" }
   ];
 
   return (
     <PageTransition>
-      <SectionHeader eyebrow="Contact" title="Let’s Build Useful Software" description="Available for internship conversations, collaborations, and software project discussions." />
+      <SectionHeader eyebrow="Contact" title="Let's Build Useful Software" description="Available for internship conversations, collaborations, and software project discussions." />
       <section className="grid gap-6 lg:grid-cols-[.9fr_1.1fr]">
         <div className="neo-card space-y-4">
           {contact.map((item) => {

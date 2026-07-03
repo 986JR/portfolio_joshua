@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import ButtonLink from "../components/ButtonLink.jsx";
 import FilterBar from "../components/FilterBar.jsx";
 import PageTransition from "../components/PageTransition.jsx";
 import SectionHeader from "../components/SectionHeader.jsx";
@@ -31,7 +32,14 @@ export default function Certificates() {
             <p className="eyebrow">{cert.organization}</p>
             <h2 className="card-title mt-2">{cert.title}</h2>
             <p className="card-copy mt-4">{cert.category} / {cert.year}</p>
-            <span className="status-pill static mt-6 inline-flex">{cert.status}</span>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <span className="status-pill static inline-flex">{cert.status}</span>
+              {cert.credentialUrl ? (
+                <ButtonLink href={cert.credentialUrl} variant="ghost" icon="ExternalLink">Open</ButtonLink>
+              ) : (
+                <span className="btn btn-disabled">Credential Soon</span>
+              )}
+            </div>
           </article>
         ))}
       </div>

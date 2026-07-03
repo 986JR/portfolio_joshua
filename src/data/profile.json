@@ -6,9 +6,11 @@
   "email": "joshuaridgers986@gmail.com",
   "phone": "+255765681723",
   "whatsapp": "https://wa.me/255765681723",
+  "instagram": "https://www.instagram.com/j.___r9/",
+  "tiktok": "https://www.tiktok.com/@smerck9",
   "resume": "/resume/Joshua_Rodgers_CV.pdf",
   "avatar": "/images/profile.png",
-  "summary": "I build secure, scalable web platforms with Java, Spring Boot, React, REST APIs, JWT authentication, and practical product thinking. I am currently studying Software Engineering at the University of Dodoma and growing into a full-stack engineer with a strong backend foundation.",
+  "summary": "I am a Software Engineering student at the University of Dodoma building practical web platforms for education, institutional operations, verification workflows, and SaaS products. My strongest foundation is Java and Spring Boot, and I pair it with React, REST APIs, authentication, databases, and thoughtful UI work to turn real problems into reliable software.",
   "shortSummary": "Java/Spring Boot and React developer focused on useful, secure, production-minded web platforms.",
   "stats": [
     { "label": "Core Stack", "value": "Java + React" },

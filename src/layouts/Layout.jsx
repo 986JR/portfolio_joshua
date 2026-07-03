@@ -56,7 +56,7 @@ export default function Layout({ children }) {
       {children}
       <footer className="mx-auto max-w-7xl px-4 pb-10 pt-8 text-sm text-muted sm:px-6">
         <div className="rounded-2xl border border-white/10 bg-panel/55 p-5 text-center shadow-neo">
-          Built with React, Tailwind CSS, and Framer Motion. © 2026 {profile.name}.
+          Built with React, Tailwind CSS, and Framer Motion. (c) 2026 {profile.name}.
         </div>
       </footer>
     </div>

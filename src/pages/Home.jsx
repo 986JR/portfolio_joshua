@@ -9,13 +9,15 @@ import projects from "../data/projects.json";
 import skills from "../data/skills.json";
 
 export default function Home() {
-  const featured = projects.filter((project) => project.featured).slice(0, 3);
+  const featured = ["courseshare", "it-dailywork", "booksphere"]
+    .map((id) => projects.find((project) => project.id === id))
+    .filter(Boolean);
 
   return (
     <PageTransition>
       <section className="hero-grid">
         <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="space-y-8">
-          <p className="eyebrow">Software Engineer Portfolio</p>
+          <p className="eyebrow">Available for Internship</p>
           <div className="space-y-5">
             <h1 className="hero-title">{profile.name}</h1>
             <p className="hero-subtitle">{profile.title}</p>
@@ -51,9 +53,17 @@ export default function Home() {
       </section>
 
       <section className="mt-16 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-        <SummaryCard icon="FolderGit2" title="Latest Projects" text="Production-minded platforms for education, operations, verification, SaaS, and student records." to="/projects">
-          <div className="space-y-2">
-            {featured.map((project) => <p key={project.id} className="compact-row">{project.name}<span>{project.status}</span></p>)}
+        <SummaryCard icon="FolderGit2" title="Projects Preview" text="Two active platforms and BookSphere, the SaaS library system currently being shaped for institutions." to="/projects">
+          <div className="project-preview-list">
+            {featured.map((project) => (
+              <div className="project-preview-row" key={project.id}>
+                <img src={project.image} alt="" loading="lazy" />
+                <span>
+                  <strong>{project.name}</strong>
+                  <small>{project.status}</small>
+                </span>
+              </div>
+            ))}
           </div>
         </SummaryCard>
         <SummaryCard icon="Code2" title="Skills Preview" text="A structured view of backend, frontend, databases, deployment, testing, and version-control skills." to="/skills">

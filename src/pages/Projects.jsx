@@ -47,7 +47,7 @@ export default function Projects() {
         ]}
       />
       <div className="mt-8 grid gap-6 lg:grid-cols-2">
-        {filtered.map((project) => <ProjectCard key={project.id} project={project} />)}
+        {filtered.map((project, index) => <ProjectCard key={project.id} project={project} index={index} />)}
       </div>
     </PageTransition>
   );

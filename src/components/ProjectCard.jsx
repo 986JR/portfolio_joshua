@@ -1,9 +1,19 @@
 import { motion } from "framer-motion";
 import ButtonLink from "./ButtonLink.jsx";
 
-export default function ProjectCard({ project }) {
+export default function ProjectCard({ project, index = 0 }) {
+  const fromLeft = index % 2 === 0;
+
   return (
-    <motion.article layout whileHover={{ y: -7 }} className="project-card">
+    <motion.article
+      layout
+      initial={{ opacity: 0, x: fromLeft ? -72 : 72, y: 18 }}
+      whileInView={{ opacity: 1, x: 0, y: 0 }}
+      viewport={{ once: true, amount: 0.24 }}
+      transition={{ duration: 0.72, ease: [0.22, 1, 0.36, 1] }}
+      whileHover={{ y: -7 }}
+      className="project-card"
+    >
       <div className="project-image-wrap">
         <img src={project.image} alt={project.name} loading="lazy" className="project-image" />
         <span className="status-pill">{project.status}</span>
